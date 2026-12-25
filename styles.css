@@ -164,13 +164,6 @@ button { font: inherit; }
 .education-item a { color: var(--accent-dark); font-weight: 600; text-decoration: none; }
 .education-item a:hover { text-decoration: underline; }
 
-.experience-list { border-top: 1px solid var(--line); }
-.experience-item { display: grid; grid-template-columns: 145px 1fr; gap: 25px; padding: 25px 0; border-bottom: 1px solid var(--line); }
-.experience-item .experience-date { margin: 4px 0 0; color: var(--accent-dark); font-size: 9px; font-weight: 800; letter-spacing: .1em; }
-.experience-role { margin: 0 0 4px; color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
-.experience-item h3 { margin: 0 0 7px; font-family: Georgia, "Times New Roman", serif; font-size: 21px; font-weight: 600; letter-spacing: -.02em; }
-.experience-item div > p:last-child { max-width: 620px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
-
 .section-heading-row.compact { margin-bottom: 28px; }
 .talk-grid { display: grid; grid-template-columns: 1.4fr .7fr; gap: 14px; }
 .talk-card { min-height: 230px; padding: 27px; border: 1px solid var(--line); border-radius: 6px; background: white; }
@@ -226,7 +219,6 @@ footer a { color: #f58a68; font-size: 12px; font-weight: 700; text-decoration: n
   .education-date { margin-bottom: 20px; }
   .publication { grid-template-columns: 1fr; gap: 17px; padding: 24px 0 29px; }
   .talk-grid, .split-lists { grid-template-columns: 1fr; }
-  .experience-item { grid-template-columns: 1fr; gap: 9px; }
   .featured-talk { grid-template-columns: 1fr; }
   .talk-graphic { min-height: 190px; }
   .split-lists { gap: 38px; }
